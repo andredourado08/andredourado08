@@ -1,28 +1,38 @@
 # André Zardini Dourado
 
-**Desenvolvedor web · Cofundador da [KD Solutions](https://kdsolutionsweb.com.br/) · Estudante de ADS na UNORTE**  
-São José do Rio Preto, SP
+**Desenvolvedor de software e cofundador da [KD Solutions](https://kdsolutionsweb.com.br/)**
 
-Na KD Solutions, converso com clientes, desenvolvo sites e automatizo tarefas. Comecei a usar Python e SQL no curso técnico em Ciência de Dados do Senac. Hoje estudo **back-end com Python** e busco estágio em desenvolvimento de software.
+São José do Rio Preto, SP · [Portfólio](https://andrezd.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9-zardini-dourado-02bab127a/) · [Currículo em PDF](https://andrezd.vercel.app/assets/curriculo-andre-dourado.pdf)
 
-[Portfólio](https://andrezd.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9-zardini-dourado-02bab127a/) · [Commitados BR no Discord](https://discord.gg/SxRN4heGFW)
+Na KD, converso com clientes, desenvolvo sites com a equipe e automatizo tarefas. No nosso site, trabalhei na integração do formulário de contato com o serviço de e-mail e na publicação na Vercel.
 
-## Projetos em destaque
+Comecei a usar Python e SQL no curso técnico de Ciência de Dados do Senac. Hoje curso Análise e Desenvolvimento de Sistemas na UNORTE e **busco estágio em desenvolvimento de software**, com foco em back-end e Python.
 
-| Projeto | O que desenvolvi |
+## Projetos para conhecer meu trabalho
+
+| Projeto | O que vale explorar |
 | --- | --- |
-| **[Quem Faz](https://andrezd.vercel.app/#projetos)** | Criei um guia de profissionais com perfis públicos e currículos privados. Fiz uma versão com **TypeScript e Cloudflare Workers** e outra com **PHP e MySQL**. |
-| **[Doaconnect](https://doaconnect.vercel.app/)** <br> [Código](https://github.com/andredourado08/Doaconnect) | Com a equipe da KD Solutions, reuni **7 pontos de doação** de São José do Rio Preto em um site com filtros por item e rotas no Google Maps. |
-| **[Organizador de arquivos](https://github.com/andredourado08/Python/blob/main/Automacao_Arquivos/automacao_arquivos.py)** | Escrevi um script em **Python** que separa arquivos de teste por extensão sem sobrescrever os que já existem na pasta de destino. |
+| **[KD Solutions](https://github.com/kdsolutions2026/KD-Solutions)** | Como uma [função em Node.js](https://github.com/kdsolutions2026/KD-Solutions/blob/main/api/contact.js) valida o contato e envia a solicitação pelo Resend. |
+| **[Doaconnect](https://github.com/andredourado08/Doaconnect)** | Com a equipe da KD, desenvolvi e publiquei um [guia de doações](https://doaconnect.vercel.app/) para Rio Preto. A busca combina o item doado com o bairro ou a instituição. |
+| **[Organizador de arquivos](https://github.com/andredourado08/Python/blob/main/Automacao_Arquivos/automacao_arquivos.py)** | Escrevi um script em Python que organiza arquivos de teste por extensão e preserva os arquivos que já existem no destino. |
+| **[Quem Faz](https://andrezd.vercel.app/#projetos)** · em desenvolvimento | Criei o cadastro, a autenticação e os perfis de profissionais. Implementei duas versões, uma com TypeScript e Cloudflare Workers e outra com PHP e MySQL. A prévia está no portfólio. |
 
-## Minha comunidade no Discord
+### Projetos que desenvolvi em equipe na KD
 
-Está aprendendo a programar? Vem pra **[Commitados BR](https://discord.gg/SxRN4heGFW)**! Mostre seu projeto, conte onde travou ou compartilhe uma solução que funcionou pra você.
-
-[![Entrar na Commitados BR pelo Discord](assets/commitados-br.png)](https://discord.gg/SxRN4heGFW)
+- [FAMA Eletromotores](https://github.com/kdsolutions2026/Fama-Eletromotores) — busca por potência, tensão e tipo de equipamento em um catálogo industrial.
+- [Salão Becker](https://github.com/kdsolutions2026/Sal-o-BECKER) — loja com simulação local de Pix e testes de repetição de pedidos.
+- [Rayanni](https://github.com/kdsolutions2026/Rayanni) — galeria de arte com filtros, navegação por teclado e carrinho que mantém a seleção entre páginas.
 
 ## Tecnologias
 
-**Web e infraestrutura** · `TypeScript` `React` `PHP` `MySQL` `Cloudflare` `Vercel`  
-**Dados e automação** · `Python` `SQL` `Power BI` `Excel`  
-**Estudos em back-end** · `FastAPI` `PostgreSQL` `Pytest` `Docker`
+| Área | Ferramentas |
+| --- | --- |
+| Desenvolvimento web | TypeScript, React, PHP, MySQL, Cloudflare e Vercel |
+| Dados e automação | Python, SQL, Power BI e Excel |
+| Em estudo | FastAPI, PostgreSQL, Pytest e Docker |
+
+## Commitados BR
+
+A Commitados BR é minha comunidade para quem está aprendendo a programar. No [Discord da Commitados BR](https://discord.gg/SxRN4heGFW), você pode mostrar um projeto, pedir ajuda com um trecho de código ou compartilhar uma solução.
+
+[![Entrar na comunidade Commitados BR no Discord](assets/commitados-br.png)](https://discord.gg/SxRN4heGFW)
